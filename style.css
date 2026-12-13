@@ -311,7 +311,7 @@ body:not(.cursor-ready) #cursor-ring { opacity: 0; }
   to { transform: translateX(-50%); }
 }
 
-section { padding: clamp(3rem, 8vw, 6rem) 0; }
+section { padding: clamp(3rem, 3vw, 3rem) 0; }
 
 .s-label {
   font-size: 0.75rem;
@@ -442,6 +442,109 @@ section { padding: clamp(3rem, 8vw, 6rem) 0; }
 }
 
 .btn-band:hover { background: var(--clr-accent2); color: #0d0d0d; transform: translateY(-2px); }
+
+
+
+
+/* ---------- Trayectoria ---------- */
+.exp-list-wrap { margin-top: 2.5rem; }
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  padding: clamp(1.5rem, 4vw, 2.25rem) 0;
+  border-top: 1px solid var(--clr-border);
+}
+.exp-row:last-child { border-bottom: 1px solid var(--clr-border); }
+
+.exp-side { display: flex; flex-direction: column; gap: 0.35rem; }
+
+.exp-date {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-accent);
+}
+.exp-role {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--clr-text);
+}
+.exp-co { font-size: 0.88rem; color: var(--clr-muted); }
+
+.exp-points {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+.exp-points li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--clr-muted);
+}
+.exp-points li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--clr-accent);
+}
+.exp-points strong { color: var(--clr-text); font-weight: 600; }
+
+@media (max-width: 767px) {
+  .exp-row { grid-template-columns: 1fr; gap: 1rem; }
+}
+/* Alinea las viñetas con el resto del contenido */
+.exp-points { padding-left: 0; }
+
+/* Etiquetas y pastillas de sitios */
+.site-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-accent);
+  margin: 1.25rem 0 0.6rem;
+}
+
+.site-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.site-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--clr-text);
+  background: var(--clr-surface2);
+  border: 1px solid var(--clr-border);
+  border-radius: 100px;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.site-pill:hover {
+  border-color: var(--clr-accent2);
+  color: var(--clr-accent);
+}
+
+
+
+
+
+
+
+
+
 
 .proj-row {
   display: grid;
